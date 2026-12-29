@@ -801,13 +801,12 @@ final class Translation_Service {
 	}
 
 	/**
-	 * Purge SiteGround's dynamic cache for the page (verified: sg_cachepress_purge_cache( $url )).
+	 * Purge the page cache for a translated page; for a UAE template (part of every page) the
+	 * whole cache (Page_Cache).
 	 *
 	 * @param int $post_id Page ID.
 	 */
 	public static function purge_cache( int $post_id ): void {
-		if ( function_exists( 'sg_cachepress_purge_cache' ) && 'publish' === get_post_status( $post_id ) ) {
-			sg_cachepress_purge_cache( (string) get_permalink( $post_id ) );
-		}
+		Page_Cache::purge_post( $post_id );
 	}
 }

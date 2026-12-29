@@ -1,5 +1,10 @@
 # Novità
 
+## 0.16.3
+
+- Header e footer tradotti e cache di SiteGround: quando si pubblica, modifica (anche in Elementor) o rimette in bozza un template UAE tradotto, o il suo originale italiano, viene svuotata la cache di tutto il sito, perché il template compare su ogni pagina. Prima veniva svuotato solo l'indirizzo del template: i visitatori (che ricevono le pagine dalla cache) continuavano a vedere il footer vecchio, in italiano, mentre gli amministratori collegati (che non passano dalla cache) vedevano quello tradotto. Funziona anche con WP Rocket, W3 Total Cache, WP Super Cache e LiteSpeed Cache.
+- Template tradotto non pubblicato: chi può modificarlo lo vede già sulle pagine della lingua per controllarlo, ma i visitatori vedono ancora quello italiano. Ora la barra di amministrazione lo segnala in rosso ("1 template EN non pubblicato"), con il link per aprirlo e pubblicarlo.
+
 ## 0.16.2
 
 - Le copie tradotte hanno sempre uno slug unico, anche in bozza: per i template UAE (che non hanno il prefisso della lingua nell'indirizzo) lo slug dell'originale riceve il suffisso della lingua ("footer01" → "footer01-en"). Prima una bozza tradotta poteva avere lo stesso slug dell'originale e l'anteprima di Elementor del template italiano caricava la copia tradotta, lasciando l'editor su "Caricamento".

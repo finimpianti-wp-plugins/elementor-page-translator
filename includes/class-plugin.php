@@ -30,6 +30,7 @@ final class Plugin {
 		Menu_Switcher::init();
 		Uae_Home_Links::init();
 		Uae_Templates::init();
+		Page_Cache::init();
 		Seo::init();
 		Lifecycle::init();
 		Visibility::init();
